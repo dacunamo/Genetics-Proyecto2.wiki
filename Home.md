@@ -5,4 +5,9 @@
 * ##  PathFinding 
 * ## BackTracking
 
-### Realizado como proyecto del curso: Algoritmos y Estructuras de Datos II
+### Realizado por: 
+### * Daniel Acuña Mora
+### * Josué Mata Rojas 
+### * Andy Ramírez Fonseca
+### * Valeria Ortiz León
+### ,como proyecto del curso: Algoritmos y Estructuras de Datos II
