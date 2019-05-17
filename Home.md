@@ -10,4 +10,4 @@
 ### * Josué Mata Rojas 
 ### * Andy Ramírez Fonseca
 ### * Valeria Ortiz León
-### ,como proyecto del curso: Algoritmos y Estructuras de Datos II
+### como proyecto del curso: Algoritmos y Estructuras de Datos II
